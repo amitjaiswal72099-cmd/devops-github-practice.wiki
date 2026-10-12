@@ -14,3 +14,8 @@ Learning Workflow
 2. Make changes.
 3. Open a pull request.
 4. Review and merge the changes.
+
+## Troubleshooting
+- Check Git Status before committing.
+- Verify the current branch before pushing.
+- Use pull request for protected branch.
